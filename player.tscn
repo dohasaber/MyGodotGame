@@ -1,0 +1,126 @@
+[gd_scene load_steps=22 format=3 uid="uid://7et8773ee4jw"]
+
+[ext_resource type="Script" uid="uid://k3nw8tvbsffq" path="res://player.gd" id="1_b26j0"]
+[ext_resource type="Texture2D" uid="uid://5dx86yjl3x54" path="res://Jumping_boy_sprites_v102/Transparent PNG/Jump/Jump-up.png" id="1_dw050"]
+[ext_resource type="Texture2D" uid="uid://lqmcchswtoqg" path="res://Jumping_boy_sprites_v102/Transparent PNG/Jump/Jump-fall.png" id="2_b26j0"]
+[ext_resource type="Texture2D" uid="uid://dvtf1tellwoa3" path="res://Jumping_boy_sprites_v102/Transparent PNG/running/frame-1.png" id="3_n7ghd"]
+[ext_resource type="Texture2D" uid="uid://dos1jrl0b5cqx" path="res://Jumping_boy_sprites_v102/Transparent PNG/running/frame-2.png" id="4_nvl01"]
+[ext_resource type="Texture2D" uid="uid://df8h7oxymsib7" path="res://Jumping_boy_sprites_v102/Transparent PNG/running/frame-3.png" id="5_ivps1"]
+[ext_resource type="Texture2D" uid="uid://ctw3oxbge44ey" path="res://Jumping_boy_sprites_v102/Transparent PNG/running/frame-4.png" id="6_urp6f"]
+[ext_resource type="Texture2D" uid="uid://bxveau57wqo0p" path="res://Jumping_boy_sprites_v102/Transparent PNG/running/frame5.png" id="7_bwjto"]
+[ext_resource type="Texture2D" uid="uid://ci7tbrsakxj86" path="res://Jumping_boy_sprites_v102/Transparent PNG/running/frame-6.png" id="8_606se"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b26j0"]
+atlas = ExtResource("2_b26j0")
+region = Rect2(0, 0, 559, 764)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u1c27"]
+atlas = ExtResource("1_dw050")
+region = Rect2(0, 0, 490, 845)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_op7ga"]
+atlas = ExtResource("2_b26j0")
+region = Rect2(0, 0, 559, 764)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q13i1"]
+atlas = ExtResource("3_n7ghd")
+region = Rect2(0, 0, 479, 797)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pylmc"]
+atlas = ExtResource("4_nvl01")
+region = Rect2(0, 0, 479, 797)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pbfsw"]
+atlas = ExtResource("5_ivps1")
+region = Rect2(0, 0, 479, 797)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5tmop"]
+atlas = ExtResource("6_urp6f")
+region = Rect2(0, 0, 479, 797)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ahtn"]
+atlas = ExtResource("7_bwjto")
+region = Rect2(0, 0, 479, 797)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lmhl"]
+atlas = ExtResource("8_606se")
+region = Rect2(0, 0, 479, 797)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n7ghd"]
+atlas = ExtResource("1_dw050")
+region = Rect2(0, 0, 490, 845)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dx0e4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b26j0")
+}],
+"loop": true,
+"name": &"down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u1c27")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_op7ga")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q13i1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pylmc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pbfsw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5tmop")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ahtn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7lmhl")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n7ghd")
+}],
+"loop": true,
+"name": &"up",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jm5j8"]
+radius = 122.528
+height = 490.113
+
+[node name="Node2D" type="Node2D" groups=["player"]]
+
+[node name="player" type="CharacterBody2D" parent="." groups=["player"]]
+position = Vector2(-29, 29)
+script = ExtResource("1_b26j0")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="player"]
+position = Vector2(17.9375, -30.8125)
+scale = Vector2(0.213205, 0.142566)
+sprite_frames = SubResource("SpriteFrames_dx0e4")
+animation = &"run"
+frame_progress = 0.247039
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player"]
+position = Vector2(14, -28)
+scale = Vector2(0.31785, 0.220358)
+shape = SubResource("CapsuleShape2D_jm5j8")

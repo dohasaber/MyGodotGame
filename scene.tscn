@@ -1,0 +1,60 @@
+[gd_scene load_steps=5 format=3 uid="uid://bwe4rqybfumqi"]
+
+[ext_resource type="PackedScene" uid="uid://cbujs26pxnct1" path="res://node_2d.tscn" id="1_3253y"]
+[ext_resource type="Script" uid="uid://l551e4n5eqed" path="res://scene.gd" id="1_u3cyc"]
+[ext_resource type="PackedScene" uid="uid://lf4otowy2f4b" path="res://obstacle.tscn" id="2_u3cyc"]
+[ext_resource type="PackedScene" uid="uid://bectsmjw1rwkf" path="res://coin.tscn" id="3_m7jmp"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_u3cyc")
+
+[node name="platform" parent="." instance=ExtResource("1_3253y")]
+position = Vector2(-656, -200)
+
+[node name="platform2" parent="." instance=ExtResource("1_3253y")]
+position = Vector2(-656, -600)
+
+[node name="platform3" parent="." instance=ExtResource("1_3253y")]
+position = Vector2(-656, -1000)
+
+[node name="obstacle" parent="." instance=ExtResource("2_u3cyc")]
+position = Vector2(1286, -283)
+
+[node name="obstacle2" parent="." instance=ExtResource("2_u3cyc")]
+position = Vector2(-155, -1083)
+
+[node name="obstacle3" parent="." instance=ExtResource("2_u3cyc")]
+position = Vector2(1108, -1076)
+
+[node name="obstacle4" parent="." instance=ExtResource("2_u3cyc")]
+position = Vector2(472, -681)
+
+[node name="obstacle6" parent="." instance=ExtResource("2_u3cyc")]
+position = Vector2(140, -280)
+
+[node name="obstacle7" parent="." instance=ExtResource("2_u3cyc")]
+position = Vector2(1283, -358)
+
+[node name="obstacle8" parent="." instance=ExtResource("2_u3cyc")]
+position = Vector2(1110, -1147)
+
+[node name="obstacle9" parent="." instance=ExtResource("2_u3cyc")]
+position = Vector2(1591, -684)
+
+[node name="Area2D" parent="." instance=ExtResource("3_m7jmp")]
+position = Vector2(-421, -399)
+
+[node name="Area2D2" parent="." instance=ExtResource("3_m7jmp")]
+position = Vector2(346, -1210)
+
+[node name="Area2D3" parent="." instance=ExtResource("3_m7jmp")]
+position = Vector2(-39, -776)
+
+[node name="Area2D4" parent="." instance=ExtResource("3_m7jmp")]
+position = Vector2(1364, -1213)
+
+[node name="Area2D5" parent="." instance=ExtResource("3_m7jmp")]
+position = Vector2(877, -405)
+
+[node name="Area2D6" parent="." instance=ExtResource("3_m7jmp")]
+position = Vector2(279, -407)

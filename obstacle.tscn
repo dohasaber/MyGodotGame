@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://lf4otowy2f4b"]
+
+[ext_resource type="Texture2D" uid="uid://d0pskqd4gusaq" path="res://video-game-element-collection.png" id="1_aubd6"]
+[ext_resource type="Script" uid="uid://dxji7vjjubryt" path="res://obstacle.gd" id="1_vcivv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tyhon"]
+size = Vector2(100, 77)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fvdov"]
+size = Vector2(94, 66)
+
+[node name="obstacle" type="StaticBody2D"]
+script = ExtResource("1_vcivv")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-3.1875, -0.9375)
+scale = Vector2(0.55387, 0.440728)
+texture = ExtResource("1_aubd6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-8, -0.5)
+shape = SubResource("RectangleShape2D_tyhon")
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(-28, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(19, 8)
+shape = SubResource("RectangleShape2D_fvdov")

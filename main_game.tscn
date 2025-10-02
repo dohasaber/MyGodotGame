@@ -1,0 +1,51 @@
+[gd_scene load_steps=10 format=3 uid="uid://dw7hnbx8bhy1n"]
+
+[ext_resource type="Script" uid="uid://cjbnrrou3eqvo" path="res://main_game.gd" id="1_1oj5k"]
+[ext_resource type="Script" uid="uid://bphax78wj4dls" path="res://parallax_2d.gd" id="2_dugkq"]
+[ext_resource type="PackedScene" uid="uid://bv2uvspitaoum" path="res://s2.tscn" id="2_l5ukw"]
+[ext_resource type="PackedScene" uid="uid://7et8773ee4jw" path="res://player.tscn" id="2_yx7mw"]
+[ext_resource type="PackedScene" uid="uid://bgvxcu8l7q10w" path="res://s3.tscn" id="3_4srsv"]
+[ext_resource type="Texture2D" uid="uid://200pqtxd6bui" path="res://Summer8.png" id="4_6bm6p"]
+[ext_resource type="PackedScene" uid="uid://bwe4rqybfumqi" path="res://scene.tscn" id="4_mf81u"]
+[ext_resource type="PackedScene" uid="uid://bqje33utdmn2n" path="res://game.tscn" id="5_02kkc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_yx7mw"]
+font_size = 63
+font_color = Color(0, 0, 0, 1)
+
+[node name="main_game" type="Node2D"]
+script = ExtResource("1_1oj5k")
+modules = Array[PackedScene]([ExtResource("2_l5ukw"), ExtResource("3_4srsv"), ExtResource("4_mf81u"), ExtResource("5_02kkc")])
+
+[node name="Node2D2" type="Node2D" parent="."]
+position = Vector2(576, 324)
+
+[node name="Parallax2D" type="Parallax2D" parent="Node2D2"]
+scroll_scale = Vector2(0.3, 0)
+repeat_size = Vector2(2304, 0)
+script = ExtResource("2_dugkq")
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D2/Parallax2D"]
+texture = ExtResource("4_6bm6p")
+
+[node name="Node2D" parent="." instance=ExtResource("2_yx7mw")]
+position = Vector2(2698, -500)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="coinlabel" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 0.621
+anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = -631.0
+offset_right = -309.392
+offset_bottom = -484.0
+text = "Coins: 0"
+label_settings = SubResource("LabelSettings_yx7mw")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(3557, -694)
+zoom = Vector2(0.5, 0.5)
+position_smoothing_enabled = true

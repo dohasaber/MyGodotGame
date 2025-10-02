@@ -1,0 +1,54 @@
+[gd_scene load_steps=5 format=3 uid="uid://bqje33utdmn2n"]
+
+[ext_resource type="PackedScene" uid="uid://cbujs26pxnct1" path="res://node_2d.tscn" id="1_e2o6t"]
+[ext_resource type="Script" uid="uid://cfv6boxbrya8d" path="res://game.gd" id="1_feb5d"]
+[ext_resource type="PackedScene" uid="uid://lf4otowy2f4b" path="res://obstacle.tscn" id="3_feb5d"]
+[ext_resource type="PackedScene" uid="uid://bectsmjw1rwkf" path="res://coin.tscn" id="4_fc0e3"]
+
+[node name="scene" type="Node2D"]
+script = ExtResource("1_feb5d")
+
+[node name="platform" parent="." instance=ExtResource("1_e2o6t")]
+position = Vector2(-656, -200)
+
+[node name="platform2" parent="." instance=ExtResource("1_e2o6t")]
+position = Vector2(-656, -600)
+
+[node name="platform3" parent="." instance=ExtResource("1_e2o6t")]
+position = Vector2(-656, -1000)
+
+[node name="obstacle2" parent="." instance=ExtResource("3_feb5d")]
+position = Vector2(566, -684)
+
+[node name="obstacle3" parent="." instance=ExtResource("3_feb5d")]
+position = Vector2(1328, -276)
+
+[node name="obstacle" parent="." instance=ExtResource("3_feb5d")]
+position = Vector2(1578, -682)
+
+[node name="obstacle5" parent="." instance=ExtResource("3_feb5d")]
+position = Vector2(1381, -1079)
+
+[node name="obstacle4" parent="." instance=ExtResource("3_feb5d")]
+position = Vector2(268, -277)
+
+[node name="obstacle6" parent="." instance=ExtResource("3_feb5d")]
+position = Vector2(-18, -1085)
+
+[node name="Area2D" parent="." instance=ExtResource("4_fc0e3")]
+position = Vector2(-352, -314)
+
+[node name="Area2D2" parent="." instance=ExtResource("4_fc0e3")]
+position = Vector2(-18, -794)
+
+[node name="Area2D3" parent="." instance=ExtResource("4_fc0e3")]
+position = Vector2(1050, -822)
+
+[node name="Area2D4" parent="." instance=ExtResource("4_fc0e3")]
+position = Vector2(-219, -1216)
+
+[node name="Area2D5" parent="." instance=ExtResource("4_fc0e3")]
+position = Vector2(763, -1220)
+
+[node name="Area2D6" parent="." instance=ExtResource("4_fc0e3")]
+position = Vector2(483, -354)

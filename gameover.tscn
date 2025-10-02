@@ -1,0 +1,71 @@
+[gd_scene load_steps=5 format=3 uid="uid://dsrcm7vgyjp40"]
+
+[ext_resource type="Script" uid="uid://55o22kdri4u8" path="res://yesbutton.gd" id="1_tpdqf"]
+[ext_resource type="Script" uid="uid://bdfwtxug858t7" path="res://nobutton.gd" id="2_eeur3"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_c7yh7"]
+font_size = 123
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_4nh4k"]
+font_size = 38
+font_color = Color(0, 0.027451, 0, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.001
+anchor_top = -0.023
+anchor_right = 0.001
+anchor_bottom = -0.023
+offset_left = 0.848
+offset_top = 16.904
+offset_right = 1146.85
+offset_bottom = 659.904
+color = Color(0.670588, 0.615686, 0.443137, 1)
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 277.0
+offset_top = 4.0
+offset_right = 923.0
+offset_bottom = 173.0
+text = "Game over"
+label_settings = SubResource("LabelSettings_c7yh7")
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 395.0
+offset_top = 249.0
+offset_right = 884.0
+offset_bottom = 309.0
+text = "do you want to play again?"
+label_settings = SubResource("LabelSettings_4nh4k")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 313.0
+offset_top = 340.0
+offset_right = 520.0
+offset_bottom = 459.0
+theme_override_font_sizes/font_size = 67
+text = "yes"
+script = ExtResource("1_tpdqf")
+
+[node name="Button2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 735.0
+offset_top = 342.0
+offset_right = 923.0
+offset_bottom = 452.0
+theme_override_font_sizes/font_size = 67
+text = "No"
+script = ExtResource("2_eeur3")

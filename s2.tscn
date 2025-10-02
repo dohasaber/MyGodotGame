@@ -1,0 +1,54 @@
+[gd_scene load_steps=5 format=3 uid="uid://bv2uvspitaoum"]
+
+[ext_resource type="Script" uid="uid://dxu0i3i27dou7" path="res://s_2.gd" id="1_585rc"]
+[ext_resource type="PackedScene" uid="uid://cbujs26pxnct1" path="res://node_2d.tscn" id="1_potva"]
+[ext_resource type="PackedScene" uid="uid://lf4otowy2f4b" path="res://obstacle.tscn" id="2_585rc"]
+[ext_resource type="PackedScene" uid="uid://bectsmjw1rwkf" path="res://coin.tscn" id="3_1yqok"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_585rc")
+
+[node name="platform" parent="." instance=ExtResource("1_potva")]
+position = Vector2(-656, -1000)
+
+[node name="platform2" parent="." instance=ExtResource("1_potva")]
+position = Vector2(-656, -600)
+
+[node name="platform3" parent="." instance=ExtResource("1_potva")]
+position = Vector2(-656, -200)
+
+[node name="obstacle3" parent="." instance=ExtResource("2_585rc")]
+position = Vector2(211, -1079)
+
+[node name="obstacle4" parent="." instance=ExtResource("2_585rc")]
+position = Vector2(1639, -1083)
+
+[node name="obstacle5" parent="." instance=ExtResource("2_585rc")]
+position = Vector2(1013, -682)
+
+[node name="obstacle6" parent="." instance=ExtResource("2_585rc")]
+position = Vector2(701, -360)
+
+[node name="obstacle7" parent="." instance=ExtResource("2_585rc")]
+position = Vector2(8, -677)
+
+[node name="obstacle8" parent="." instance=ExtResource("2_585rc")]
+position = Vector2(703, -283)
+
+[node name="obstacle9" parent="." instance=ExtResource("2_585rc")]
+position = Vector2(1011, -758)
+
+[node name="Area2D" parent="." instance=ExtResource("3_1yqok")]
+position = Vector2(-150, -775)
+
+[node name="Area2D2" parent="." instance=ExtResource("3_1yqok")]
+position = Vector2(330, -405)
+
+[node name="Area2D3" parent="." instance=ExtResource("3_1yqok")]
+position = Vector2(733, -781)
+
+[node name="Area2D4" parent="." instance=ExtResource("3_1yqok")]
+position = Vector2(565, -1221)
+
+[node name="obstacle10" parent="." instance=ExtResource("2_585rc")]
+position = Vector2(1641, -284)

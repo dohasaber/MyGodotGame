@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3 uid="uid://bqje33utdmn2n"]
+
+[ext_resource type="PackedScene" uid="uid://cbujs26pxnct1" path="res://node_2d.tscn" id="1_e2o6t"]
+[ext_resource type="Script" uid="uid://cfv6boxbrya8d" path="res://game.gd" id="1_feb5d"]
+[ext_resource type="PackedScene" uid="uid://d3rwew4rd0fb5" path="res://obss.tscn" id="2_e2o6t"]
+
+[node name="scene" type="Node2D"]
+script = ExtResource("1_feb5d")
+
+[node name="platform" parent="." instance=ExtResource("1_e2o6t")]
+position = Vector2(-656, -200)
+
+[node name="platform2" parent="." instance=ExtResource("1_e2o6t")]
+position = Vector2(-656, -550)
+
+[node name="platform3" parent="." instance=ExtResource("1_e2o6t")]
+position = Vector2(-656, -900)
+
+[node name="Area2D" parent="." instance=ExtResource("2_e2o6t")]
+position = Vector2(-40, -273)
+
+[node name="Area2D2" parent="." instance=ExtResource("2_e2o6t")]
+position = Vector2(-318, -622)
+
+[node name="Area2D3" parent="." instance=ExtResource("2_e2o6t")]
+position = Vector2(663, -631)
+
+[node name="Area2D4" parent="." instance=ExtResource("2_e2o6t")]
+position = Vector2(785, -277)
+
+[node name="Area2D5" parent="." instance=ExtResource("2_e2o6t")]
+position = Vector2(88, -967)
+
+[node name="Area2D6" parent="." instance=ExtResource("2_e2o6t")]
+position = Vector2(988, -974)
